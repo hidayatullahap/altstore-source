@@ -1,0 +1,43 @@
+{
+  "name": "Kucing Apps",
+  "identifier": "dev.kucing.source",
+  "subtitle": "Apps by Hidayatullah Agung Prasetyo",
+  "description": "Apps that work fully on your phone, with no account and no server.",
+  "iconURL": "https://raw.githubusercontent.com/hidayatullahap/altstore-source/main/icon.png",
+  "website": "https://github.com/hidayatullahap/altstore-source",
+  "tintColor": "2D7A00",
+  "apps": [
+    {
+      "name": "Kucing Pocket",
+      "bundleIdentifier": "dev.kucing.mypocket",
+      "developerName": "Hidayatullah Agung Prasetyo",
+      "subtitle": "Money tracking, fully offline",
+      "localizedDescription": "Track your money in pockets. Add transactions, set budgets, move money between pockets and see reports. Everything stays on your phone. No account and no server.",
+      "iconURL": "https://raw.githubusercontent.com/hidayatullahap/altstore-source/main/icon.png",
+      "tintColor": "2D7A00",
+      "category": "finance",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "First release.",
+          "downloadURL": "https://github.com/hidayatullahap/altstore-source/releases/download/v1.0.0/KucingPocket-1.0.0.ipa",
+          "size": 12184791,
+          "sha256": "db65737f70390eca81c4df92ba9cae3241622ef3ee6faebd935d52e3196c95a7",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Kucing Pocket reads your position when you add a transaction, so it can save where the money was spent. The position stays on your phone.",
+          "NSPhotoLibraryUsageDescription": "Kucing Pocket reads the photo you choose, so it can keep a copy with the transaction. The photo stays on your phone.",
+          "NSCameraUsageDescription": "Kucing Pocket uses the camera to take a photo for a transaction. The photo stays on your phone."
+        }
+      }
+    }
+  ],
+  "news": []
+}
