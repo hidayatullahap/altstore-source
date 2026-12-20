@@ -19,6 +19,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "Parent categories, category merge, reports by parent, typed category position, and motion and gesture improvements.",
+          "downloadURL": "https://github.com/hidayatullahap/altstore-source/releases/download/v1.1.0/KucingPocket-1.1.0.ipa",
+          "size": 12773457,
+          "sha256": "7847ae126ddd30ecf4fc78332bd502a9ce3159de23f458def919949c3d0c81db",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-20",
